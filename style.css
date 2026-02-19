@@ -1,0 +1,43 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #f3e8ff; /* light lavender */
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+.buttons {
+    margin: 20px;
+}
+
+button {
+    padding: 8px 15px;
+    margin: 5px;
+    border: none;
+    background-color: #c084fc;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: #a855f7;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.image {
+    margin: 10px;
+}
+
+.image img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
